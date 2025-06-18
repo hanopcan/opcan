@@ -6116,4 +6116,12 @@ article h3 {
   border-radius: 10px;
 }
 
+/* Styling for blog and single posts */
+.single-post .entry-meta .updated {
+  font-weight: 500;
+}
+.single-post .entry-content > * {
+  line-height: 1.5;
+}
+
 /*# sourceMappingURL=theme.css.map */

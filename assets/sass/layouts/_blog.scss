@@ -1,0 +1,20 @@
+/* Styling for blog and single posts */
+
+.single-post {
+
+    .entry-meta {
+
+        // .published {
+        //     font-style: italic;
+        // }
+        .updated {
+            font-weight: $base-font-weight-heavy;
+        }
+    }
+
+    .entry-content > * {
+        line-height: 1.5;
+    }
+
+}
+
