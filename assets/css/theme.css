@@ -5601,6 +5601,7 @@ p + ul {
   min-height: 2rem;
   background-color: #6e855d;
   color: #F7F9FB;
+  font-weight: bold;
 }
 .btn:hover, .nf-form-cont .field-wrap input[type=button]:hover, .wp-block-button__link:hover {
   text-decoration: none;
