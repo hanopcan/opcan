@@ -25,7 +25,7 @@ $query_args = array(
 $the_query = new WP_Query( $query_args ); ?>
 
 <section class="talks-teasers">
-<h2>Talks</h2>
+<h2>My upcoming talks</h2>
 
 	<?php
 	// The Loop.
@@ -55,11 +55,5 @@ $the_query = new WP_Query( $query_args ); ?>
 		<?php
 	}
 	?>
-
-	<p>If you'd like to see what I've done in the past, you can follow the link below to see a list of the talks I've given.</p>
-
-	<a class="btn icon icon-arrow-right" href="past-talks/">
-		<span>See my past talks</span>
-	</a>
 
 </section> 

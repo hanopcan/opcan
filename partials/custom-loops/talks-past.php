@@ -25,6 +25,7 @@ $today = date('Ymd');
 	if ( $the_query->have_posts() ) { ?>
 
 		<section class="talks-teasers-past">
+			<h2>Past talks</h2>
     				
 			<?php 
 			while( $the_query->have_posts() ) : $the_query->the_post(); ?>
