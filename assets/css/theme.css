@@ -6093,6 +6093,13 @@ article h3 {
   margin-bottom: 2rem;
 }
 
+.single-post a {
+  text-decoration: underline;
+}
+.single-post a:hover {
+  text-decoration: none;
+}
+
 .teaser {
   padding-top: 1.5rem;
   padding-bottom: 1.5rem;
