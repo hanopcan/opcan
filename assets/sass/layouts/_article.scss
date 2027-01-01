@@ -30,11 +30,17 @@ article {
 
 .single-post article {
 
-    a {
+    p a {
         text-decoration: underline;
+        color: $opcan_accent1-dark;
 
         &:hover {
             text-decoration: none;
+            color: $opcan_accent3;
         }
+    }
+
+    .wp-block-column-is-layout-flow > * {
+        margin-block-start: 1rem !important;
     }
 }

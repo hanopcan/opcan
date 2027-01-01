@@ -5808,7 +5808,7 @@ twitter-widget {
 }
 
 .wp-block-quote .wp-block-paragraph {
-  color: #2BAFC5;
+  color: #C52B61;
   font-weight: bold;
   font-size: 20px;
   border-left: 4px solid #2BAFC5;
@@ -6093,11 +6093,16 @@ article h3 {
   margin-bottom: 2rem;
 }
 
-.single-post a {
+.single-post article p a {
   text-decoration: underline;
+  color: #1b6d7b;
 }
-.single-post a:hover {
+.single-post article p a:hover {
   text-decoration: none;
+  color: #C52B61;
+}
+.single-post article .wp-block-column-is-layout-flow > * {
+  margin-block-start: 1rem !important;
 }
 
 .teaser {
