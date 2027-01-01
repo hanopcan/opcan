@@ -5807,6 +5807,14 @@ twitter-widget {
   padding: 0 1rem;
 }
 
+.wp-block-quote .wp-block-paragraph {
+  color: #2BAFC5;
+  font-weight: bold;
+  font-size: 20px;
+  border-left: 4px solid #2BAFC5;
+  padding: 1rem;
+}
+
 /* Header bar across all pages
    Controls layout of logo, site title and site description */
 .wrapper-navbar {
